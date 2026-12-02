@@ -1,0 +1,3104 @@
+{
+  "release": "本地Release · 179a7bd6",
+  "upstream_commit": "179a7bd62ac2002436c5af2d3fb2c1cd1a4a45b7",
+  "build_flavor": "upstream-main-local-release",
+  "official_release": false,
+  "native_f1_count": 63,
+  "extended_option_count": 25,
+  "items": [
+    {
+      "name": "DARNER_MENU_PRESET",
+      "label": "画质预设",
+      "original_label": "PRESETS",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "自定义 [默认]"
+        },
+        {
+          "value": "custom",
+          "label": "自定义"
+        },
+        {
+          "value": "ultra",
+          "label": "超级性能"
+        },
+        {
+          "value": "low",
+          "label": "低"
+        },
+        {
+          "value": "medium",
+          "label": "中"
+        },
+        {
+          "value": "high",
+          "label": "高"
+        },
+        {
+          "value": "veryhigh",
+          "label": "非常高"
+        },
+        {
+          "value": "max",
+          "label": "最高画质（有崩溃风险）"
+        }
+      ],
+      "help": [
+        "上游F1选项：PRESETS。",
+        "脚本仅保存选项，不修改上游源码或引擎逻辑。",
+        "不确定时保留标注 [默认] 的值；实验项建议逐个对照测试。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "custom",
+      "default_source": "native runtime fallback",
+      "default_label": "自定义 [默认]"
+    },
+    {
+      "name": "DARNER_MENU_PAGE",
+      "label": "菜单页面",
+      "original_label": "PAGE",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "画面 [默认]"
+        },
+        {
+          "value": "picture",
+          "label": "画面"
+        },
+        {
+          "value": "lighting",
+          "label": "光照"
+        },
+        {
+          "value": "memory",
+          "label": "内存/显存"
+        },
+        {
+          "value": "framegen",
+          "label": "帧生成倍数"
+        },
+        {
+          "value": "display",
+          "label": "显示和信息"
+        },
+        {
+          "value": "stats",
+          "label": "STATS PANEL"
+        },
+        {
+          "value": "controls",
+          "label": "输入设备模式"
+        },
+        {
+          "value": "tools",
+          "label": "工具"
+        },
+        {
+          "value": "advanced",
+          "label": "高级实验选项"
+        }
+      ],
+      "help": [
+        "上游F1选项：PAGE。",
+        "脚本仅保存选项，不修改上游源码或引擎逻辑。",
+        "不确定时保留标注 [默认] 的值；实验项建议逐个对照测试。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "picture",
+      "default_source": "native runtime fallback",
+      "default_label": "画面 [默认]"
+    },
+    {
+      "name": "DARNER_MENU_RES",
+      "label": "分辨率",
+      "original_label": "RESOLUTION",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "2560×1440 [默认]"
+        },
+        {
+          "value": "1440",
+          "label": "2560X1440"
+        },
+        {
+          "value": "1080to1440",
+          "label": "1920X1080 TO 2560X1440"
+        },
+        {
+          "value": "4k",
+          "label": "3840X2160"
+        }
+      ],
+      "help": [
+        "选择Series X的输出与内部渲染组合。",
+        "4K负载较高；1080P升1440P更省渲染开销。",
+        "4K画质测试保留4K；帧率优先试1440P。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "1440",
+      "default_source": "native runtime fallback",
+      "default_label": "2560×1440 [默认]"
+    },
+    {
+      "name": "DARNER_MENU_S_RES",
+      "label": "分辨率",
+      "original_label": "RESOLUTION",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "自动（随DLSS档位） [默认]"
+        },
+        {
+          "value": "720",
+          "label": "1280×720（游戏原生）"
+        },
+        {
+          "value": "626",
+          "label": "1113X626"
+        },
+        {
+          "value": "540",
+          "label": "960X540"
+        },
+        {
+          "value": "360",
+          "label": "640X360 (ARMS FLICKER)"
+        }
+      ],
+      "help": [
+        "选择Series S的内部尺寸，输出保持1080P。",
+        "非720P依赖DLSS；此版本不支持Series S DLAA。",
+        "先用720P；速度优先可试更低尺寸。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "720",
+      "default_source": "native runtime fallback",
+      "default_label": "自动（随DLSS档位） [默认]"
+    },
+    {
+      "name": "DARNER_MENU_CONSOLE",
+      "label": "主机规格",
+      "original_label": "CONSOLE",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "Series X [默认]"
+        },
+        {
+          "value": "series-x",
+          "label": "SERIES X"
+        },
+        {
+          "value": "series-s",
+          "label": "SERIES S（更快）"
+        }
+      ],
+      "help": [
+        "选择Series X画质配置或Series S轻量配置。",
+        "Series S降低内部画面负载，也会影响画质。",
+        "画质测试用Series X；速度优先可试Series S。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "series-x",
+      "default_source": "native runtime fallback",
+      "default_label": "Series X [默认]"
+    },
+    {
+      "name": "DARNER_ADVISOR",
+      "label": "瓶颈提示（F2）",
+      "original_label": "WHAT LIMITS FPS (F2)",
+      "live": true,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "0",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "help": [
+        "分析当前帧率受限于编译、CPU、GPU或显存。",
+        "这是采样提示，不能代替完整性能分析。",
+        "调试时开；正常游玩可按F2关闭。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "0",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_MENU_DLSS",
+      "label": "DLSS",
+      "original_label": "DLSS",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "质量 [默认]"
+        },
+        {
+          "value": "quality",
+          "label": "质量"
+        },
+        {
+          "value": "balanced",
+          "label": "平衡"
+        },
+        {
+          "value": "performance",
+          "label": "性能"
+        },
+        {
+          "value": "ultraperformance",
+          "label": "超级性能"
+        },
+        {
+          "value": "dlaa",
+          "label": "DLAA（原生）"
+        },
+        {
+          "value": "off",
+          "label": "关闭"
+        }
+      ],
+      "help": [
+        "选择DLSS升频或原生分辨率DLAA抗锯齿。",
+        "质量到超级性能逐渐降低内部分辨率。",
+        "5070 Ti帧率优先用质量；画质测试用DLAA。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "quality",
+      "default_source": "native runtime fallback",
+      "default_label": "质量 [默认]"
+    },
+    {
+      "name": "DARNER_MENU_FRAMEGEN",
+      "label": "帧生成倍数",
+      "original_label": "FRAME GENERATION",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "0",
+          "label": "关闭"
+        },
+        {
+          "value": "2",
+          "label": "2X"
+        },
+        {
+          "value": "3",
+          "label": "3X"
+        },
+        {
+          "value": "4",
+          "label": "4X"
+        },
+        {
+          "value": "5",
+          "label": "5X"
+        },
+        {
+          "value": "6",
+          "label": "6X（最高）"
+        }
+      ],
+      "help": [
+        "在真实渲染帧之间生成额外的显示帧。",
+        "不加速游戏逻辑；会增加延迟和显存占用。",
+        "先关以测真实帧率；稳定后从2倍试起。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "0",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_MENU_FG_TYPE",
+      "label": "帧生成类型",
+      "original_label": "FRAME GEN TYPE",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "自动 [默认]"
+        },
+        {
+          "value": "auto",
+          "label": "自动"
+        },
+        {
+          "value": "dlss",
+          "label": "DLSS"
+        },
+        {
+          "value": "fsr",
+          "label": "FSR 3（兼容旧显卡）"
+        },
+        {
+          "value": "fsr4",
+          "label": "FSR 4（实验）"
+        }
+      ],
+      "help": [
+        "选择生成额外显示帧的技术。",
+        "DLSS取决于RTX代际；FSR 3通常为2倍。",
+        "RTX 5070 Ti选DLSS；不确定时用自动。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "auto",
+      "default_source": "native runtime fallback",
+      "default_label": "自动 [默认]"
+    },
+    {
+      "name": "DARNER_MOVIE_GATE",
+      "label": "过场影片暂停插帧",
+      "original_label": "FRAME GEN PAUSED IN MOVIES",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "help": [
+        "播放过场影片时暂时停止帧生成。",
+        "可避免影片节奏或黑屏问题；不影响真实渲染。",
+        "先保持标注 [默认] 的值；影片异常时试开启。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_MFG_UNLOCKER",
+      "label": "MFG 解锁模组（RTX 20/30）",
+      "original_label": "MFG UNLOCKER (MOD, RTX 20/30)",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "help": [
+        "加载第三方模组，为旧RTX尝试启用插帧。",
+        "会下载并加载模组，兼容性由模组决定。",
+        "RTX 5070 Ti关闭；20/30系列按需测试。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_FORCE_MFG_RTX40",
+      "label": "强制RTX 40使用3倍（模组）",
+      "original_label": "FORCE 3X ON RTX 40 (MOD)",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "help": [
+        "通过第三方模组为RTX 40尝试3倍DLSS插帧。",
+        "RTX 40缺少翻转计量，输出节奏可能不如2倍。",
+        "RTX 5070 Ti关闭；RTX 40按需试用。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_MENU_FPS",
+      "label": "帧率上限",
+      "original_label": "FRAME RATE CAP",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "不限制 [默认]"
+        },
+        {
+          "value": "1000",
+          "label": "不限制"
+        },
+        {
+          "value": "120",
+          "label": "120"
+        },
+        {
+          "value": "60",
+          "label": "60"
+        },
+        {
+          "value": "30",
+          "label": "30（游戏原生）"
+        }
+      ],
+      "help": [
+        "限制游戏实际渲染帧率和运行节奏。",
+        "高上限不会消除CPU瓶颈；插帧另行计算。",
+        "性能测试用不限；稳定游玩可设30或60。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "1000",
+      "default_source": "native runtime fallback",
+      "default_label": "不限制 [默认]"
+    },
+    {
+      "name": "DARNER_FPS_LINE",
+      "label": "画面顶部帧率",
+      "original_label": "FPS AT THE TOP",
+      "live": true,
+      "values": [
+        {
+          "value": null,
+          "label": "开启 [默认]"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        },
+        {
+          "value": "0",
+          "label": "关闭"
+        }
+      ],
+      "help": [
+        "在画面顶部显示渲染帧率。",
+        "便于观察卡顿；不会提升游戏速度。",
+        "调试时开；不想遮挡画面时关闭。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "1",
+      "default_source": "native runtime fallback",
+      "default_label": "开启 [默认]"
+    },
+    {
+      "name": "DARNER_HUD_SIDE",
+      "label": "帧率和统计面板位置",
+      "original_label": "FPS AND STATS POSITION",
+      "live": true,
+      "values": [
+        {
+          "value": null,
+          "label": "左上角 [默认]"
+        },
+        {
+          "value": "left",
+          "label": "左上角"
+        },
+        {
+          "value": "right",
+          "label": "右上角"
+        }
+      ],
+      "help": [
+        "选择帧率行及F3面板的顶角位置。",
+        "不改变渲染分辨率；游戏F1支持实时切换。",
+        "界面被遮挡时可改右上角。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "group": "stats",
+      "default_label": "左上角 [默认]",
+      "default_value": "left",
+      "default_source": "native runtime fallback"
+    },
+    {
+      "name": "DARNER_PANEL",
+      "label": "统计面板（F3）",
+      "original_label": "STATS PANEL (F3)",
+      "live": true,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "0",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "help": [
+        "按F3显示帧时、显存、内存和绘制统计。",
+        "插帧显示帧率为估算；GPU忙时来自队列。",
+        "定位卡顿时开；日常游玩按需关闭。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "0",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_PANEL_SEE",
+      "label": "统计面板透明度",
+      "original_label": "SEE-THROUGH",
+      "live": true,
+      "values": [
+        {
+          "value": null,
+          "label": "不透明 [默认]"
+        },
+        {
+          "value": "",
+          "label": "不透明"
+        },
+        {
+          "value": "25",
+          "label": "25%"
+        },
+        {
+          "value": "50",
+          "label": "50%"
+        },
+        {
+          "value": "75",
+          "label": "75%"
+        }
+      ],
+      "help": [
+        "上游F1选项：SEE-THROUGH。",
+        "脚本仅保存选项，不修改上游源码或引擎逻辑。",
+        "不确定时保留标注 [默认] 的值；实验项建议逐个对照测试。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "不透明 [默认]"
+    },
+    {
+      "name": "DARNER_PANEL_FPS",
+      "label": "帧率和帧时间",
+      "original_label": "FPS AND FRAME TIME",
+      "live": true,
+      "values": [
+        {
+          "value": null,
+          "label": "显示 [默认]"
+        },
+        {
+          "value": "",
+          "label": "显示"
+        },
+        {
+          "value": "0",
+          "label": "隐藏"
+        }
+      ],
+      "help": [
+        "上游F1选项：FPS AND FRAME TIME。",
+        "脚本仅保存选项，不修改上游源码或引擎逻辑。",
+        "不确定时保留标注 [默认] 的值；实验项建议逐个对照测试。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "显示 [默认]"
+    },
+    {
+      "name": "DARNER_PANEL_GAME",
+      "label": "主机规格和版本",
+      "original_label": "CONSOLE AND BUILD",
+      "live": true,
+      "values": [
+        {
+          "value": null,
+          "label": "显示 [默认]"
+        },
+        {
+          "value": "",
+          "label": "显示"
+        },
+        {
+          "value": "0",
+          "label": "隐藏"
+        }
+      ],
+      "help": [
+        "上游F1选项：CONSOLE AND BUILD。",
+        "脚本仅保存选项，不修改上游源码或引擎逻辑。",
+        "不确定时保留标注 [默认] 的值；实验项建议逐个对照测试。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "显示 [默认]"
+    },
+    {
+      "name": "DARNER_PANEL_PICTURE",
+      "label": "分辨率、DLSS和光追",
+      "original_label": "RESOLUTION, DLSS, RAYS",
+      "live": true,
+      "values": [
+        {
+          "value": null,
+          "label": "显示 [默认]"
+        },
+        {
+          "value": "",
+          "label": "显示"
+        },
+        {
+          "value": "0",
+          "label": "隐藏"
+        }
+      ],
+      "help": [
+        "上游F1选项：RESOLUTION, DLSS, RAYS。",
+        "脚本仅保存选项，不修改上游源码或引擎逻辑。",
+        "不确定时保留标注 [默认] 的值；实验项建议逐个对照测试。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "显示 [默认]"
+    },
+    {
+      "name": "DARNER_PANEL_GPU",
+      "label": "GPU耗时与绘制数",
+      "original_label": "GPU TIME AND DRAWS",
+      "live": true,
+      "values": [
+        {
+          "value": null,
+          "label": "显示 [默认]"
+        },
+        {
+          "value": "",
+          "label": "显示"
+        },
+        {
+          "value": "0",
+          "label": "隐藏"
+        }
+      ],
+      "help": [
+        "上游F1选项：GPU TIME AND DRAWS。",
+        "脚本仅保存选项，不修改上游源码或引擎逻辑。",
+        "不确定时保留标注 [默认] 的值；实验项建议逐个对照测试。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "显示 [默认]"
+    },
+    {
+      "name": "DARNER_PANEL_MEMORY",
+      "label": "游戏内存和显存",
+      "original_label": "GAME RAM AND VRAM",
+      "live": true,
+      "values": [
+        {
+          "value": null,
+          "label": "显示 [默认]"
+        },
+        {
+          "value": "",
+          "label": "显示"
+        },
+        {
+          "value": "0",
+          "label": "隐藏"
+        }
+      ],
+      "help": [
+        "上游F1选项：GAME RAM AND VRAM。",
+        "脚本仅保存选项，不修改上游源码或引擎逻辑。",
+        "不确定时保留标注 [默认] 的值；实验项建议逐个对照测试。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "显示 [默认]"
+    },
+    {
+      "name": "DARNER_PANEL_CPU",
+      "label": "CPU占用与可用内存",
+      "original_label": "CPU USE AND FREE RAM",
+      "live": true,
+      "values": [
+        {
+          "value": null,
+          "label": "显示 [默认]"
+        },
+        {
+          "value": "",
+          "label": "显示"
+        },
+        {
+          "value": "0",
+          "label": "隐藏"
+        }
+      ],
+      "help": [
+        "上游F1选项：CPU USE AND FREE RAM。",
+        "脚本仅保存选项，不修改上游源码或引擎逻辑。",
+        "不确定时保留标注 [默认] 的值；实验项建议逐个对照测试。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "显示 [默认]"
+    },
+    {
+      "name": "DARNER_PANEL_SPECS",
+      "label": "电脑硬件信息",
+      "original_label": "PC SPECS (CPU, RAM, GPU)",
+      "live": true,
+      "values": [
+        {
+          "value": null,
+          "label": "显示 [默认]"
+        },
+        {
+          "value": "",
+          "label": "显示"
+        },
+        {
+          "value": "0",
+          "label": "隐藏"
+        }
+      ],
+      "help": [
+        "上游F1选项：PC SPECS (CPU, RAM, GPU)。",
+        "脚本仅保存选项，不修改上游源码或引擎逻辑。",
+        "不确定时保留标注 [默认] 的值；实验项建议逐个对照测试。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "显示 [默认]"
+    },
+    {
+      "name": "DARNER_PANEL_GRAPHS",
+      "label": "统计曲线",
+      "original_label": "GRAPHS",
+      "live": true,
+      "values": [
+        {
+          "value": null,
+          "label": "显示 [默认]"
+        },
+        {
+          "value": "",
+          "label": "显示"
+        },
+        {
+          "value": "0",
+          "label": "隐藏"
+        }
+      ],
+      "help": [
+        "上游F1选项：GRAPHS。",
+        "脚本仅保存选项，不修改上游源码或引擎逻辑。",
+        "不确定时保留标注 [默认] 的值；实验项建议逐个对照测试。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "显示 [默认]"
+    },
+    {
+      "name": "DARNER_PANEL_COST",
+      "label": "显示面板自身开销",
+      "original_label": "WHAT THE PANEL COSTS",
+      "live": true,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "help": [
+        "上游F1选项：WHAT THE PANEL COSTS。",
+        "脚本仅保存选项，不修改上游源码或引擎逻辑。",
+        "不确定时保留标注 [默认] 的值；实验项建议逐个对照测试。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_FULLSCREEN",
+      "label": "无边框全屏",
+      "original_label": "FULLSCREEN (NO BORDER)",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "help": [
+        "使用覆盖桌面的无边框窗口。",
+        "更适合沉浸游玩；切换后需重启。",
+        "调试用关闭的窗口模式；游玩按喜好。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_MENU_INPUT_PROFILE",
+      "label": "输入方案",
+      "original_label": "INPUT PROFILE (RESTART)",
+      "live": false,
+      "values": [
+        {
+          "value": "darner",
+          "label": "Darner 原版"
+        },
+        {
+          "value": "pc-native",
+          "label": "PC 原生（GGAA）"
+        }
+      ],
+      "help": [
+        "启动器和 F1 共用这个输入方案。",
+        "PC 原生启动时自动使用经典控制方案，键位通过 F9 编辑。",
+        "保存后在下次启动时生效。"
+      ],
+      "origin": "local-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "darner",
+      "default_source": "native runtime fallback",
+      "default_label": "Darner 原版 [默认]"
+    },
+    {
+      "name": "DARNER_CONTROLS",
+      "label": "输入设备模式",
+      "original_label": "CONTROLS",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "自动 [默认]"
+        },
+        {
+          "value": "",
+          "label": "自动"
+        },
+        {
+          "value": "keyboard",
+          "label": "键鼠"
+        },
+        {
+          "value": "gamepad",
+          "label": "手柄"
+        },
+        {
+          "value": "dualsense",
+          "label": "DualSense（原生）"
+        }
+      ],
+      "help": [
+        "选择自动、键鼠、手柄或原生DualSense。",
+        "强制手柄时会关闭游戏中的键鼠设备路径。",
+        "先用自动并开启键鼠兜底；只用手柄时再选手柄。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "自动 [默认]"
+    },
+    {
+      "name": "DARNER_MOUSE_CAPTURE",
+      "label": "捕获鼠标",
+      "original_label": "MOUSE CAPTURE",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "help": [
+        "游戏获得焦点后限制鼠标离开窗口。",
+        "方便转动视角；切出窗口前可用Alt+Tab。",
+        "鼠标控制游戏时开；调试多窗口时关。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_MNK",
+      "label": "鼠标和键盘控制",
+      "original_label": "MOUSE AND KEYBOARD",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "help": [
+        "启用游戏的鼠标和键盘输入路径。",
+        "开启后图标与键位受当前上游版本和绑定方式影响。",
+        "键鼠玩家开启；强制手柄模式时关闭。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_MENU_KEY_BINDINGS",
+      "label": "按键绑定（在游戏中编辑）",
+      "original_label": "KEY BINDINGS",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "打开按键编辑器 [默认]"
+        },
+        {
+          "value": "",
+          "label": "回车打开"
+        }
+      ],
+      "help": [
+        "打开键位与鼠标灵敏度设置。",
+        "按回车后输入新键；写入当前目录配置。",
+        "先用默认键位；冲突时只调整对应按键。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "打开按键编辑器 [默认]"
+    },
+    {
+      "name": "DARNER_VEHICLE_AUTO_CENTER",
+      "label": "车辆视角自动回正",
+      "original_label": "VEHICLE AUTO-CENTER",
+      "live": true,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "help": [
+        "驾驶车辆时，让镜头自动回到车辆后方。",
+        "关闭后保留你手动旋转的视角。",
+        "依喜好选择；手柄驾驶可先开启。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_KEY_STICK_MENU",
+      "label": "地图按键速度",
+      "original_label": "MAP KEY SPEED",
+      "live": true,
+      "values": [
+        {
+          "value": null,
+          "label": "0.5 [默认]"
+        },
+        {
+          "value": "0.25",
+          "label": "0.25"
+        },
+        {
+          "value": "0.4",
+          "label": "0.4"
+        },
+        {
+          "value": "",
+          "label": "0.5"
+        },
+        {
+          "value": "0.75",
+          "label": "0.75"
+        },
+        {
+          "value": "1",
+          "label": "1 (FULL)"
+        }
+      ],
+      "help": [
+        "控制地图和菜单中按键模拟摇杆的速度。",
+        "只影响对应键盘操作，不是游戏运行速度。",
+        "保持默认0.5，过快可调到0.25。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "0.5 [默认]"
+    },
+    {
+      "name": "DARNER_IME_ENGLISH",
+      "label": "使用英文键盘布局",
+      "original_label": "ENGLISH KEYBOARD",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "help": [
+        "游戏使用英文键盘布局。",
+        "可减少中文输入法截获按键；需要重启。",
+        "键鼠控制不响应时可开启。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_ADAPTER",
+      "label": "显卡",
+      "original_label": "GPU",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "自动 [默认]"
+        },
+        {
+          "value": "",
+          "label": "自动"
+        },
+        {
+          "value": "NVIDIA GeForce RTX 5070 Ti",
+          "label": "RTX 5070 Ti"
+        }
+      ],
+      "help": [
+        "指定运行游戏的显卡；自动由上游选择。",
+        "适合多显卡电脑，不会自动修改驱动功耗设置。",
+        "选RTX 5070 Ti；单显卡使用自动即可。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "自动 [默认]"
+    },
+    {
+      "name": "DARNER_DLSS_PRESET",
+      "label": "DLSS模型",
+      "original_label": "DLSS MODEL",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "SDK 自选模型 [默认]"
+        },
+        {
+          "value": "",
+          "label": "SDK 自选模型"
+        },
+        {
+          "value": "auto",
+          "label": "自动（按模式）"
+        },
+        {
+          "value": "k",
+          "label": "K"
+        },
+        {
+          "value": "j",
+          "label": "J"
+        },
+        {
+          "value": "m",
+          "label": "M"
+        },
+        {
+          "value": "l",
+          "label": "L"
+        }
+      ],
+      "help": [
+        "选择DLSS重建模型，而不是渲染分辨率。",
+        "自动会按模式选择；模型性能与拖影表现不同。",
+        "先用自动或默认；固定DLAA测试可用K。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "SDK 自选模型 [默认]"
+    },
+    {
+      "name": "DARNER_SHARPEN",
+      "label": "DLSS 后锐化（NIS）",
+      "original_label": "SHARPEN (NIS)",
+      "live": true,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "0",
+          "label": "关闭"
+        },
+        {
+          "value": "0.2",
+          "label": "0.2"
+        },
+        {
+          "value": "0.35",
+          "label": "0.35"
+        },
+        {
+          "value": "0.5",
+          "label": "0.5"
+        },
+        {
+          "value": "0.7",
+          "label": "0.7"
+        },
+        {
+          "value": "1",
+          "label": "1.0 (MAX)"
+        }
+      ],
+      "help": [
+        "DLSS处理后增加NIS锐化。",
+        "不会增加真实细节，过高会出现锐化边缘。",
+        "先关闭；画面偏软时小幅开启。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "0",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_AMBIENT",
+      "label": "环境光估算",
+      "original_label": "LIGHT ESTIMATE",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "0.8 [默认]"
+        },
+        {
+          "value": "0.8",
+          "label": "0.8"
+        },
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "0.5",
+          "label": "0.5"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        }
+      ],
+      "help": [
+        "估算缺失的环境漫反射，提亮暗部。",
+        "数值越高越亮，可能改变原有明暗关系。",
+        "先用0.8；太亮再降，画质对照可关闭。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "0.8",
+      "default_source": "darner play-defaults",
+      "default_label": "0.8 [默认]"
+    },
+    {
+      "name": "DARNER_SHADOW_LIFT",
+      "label": "阴影灰度提亮",
+      "original_label": "GRAY SHADOW LIFT",
+      "live": true,
+      "values": [
+        {
+          "value": null,
+          "label": "0%（关闭） [默认]"
+        },
+        {
+          "value": "0",
+          "label": "0%（关闭）"
+        },
+        {
+          "value": "0.03",
+          "label": "10%"
+        },
+        {
+          "value": "0.06",
+          "label": "20%"
+        },
+        {
+          "value": "0.09",
+          "label": "30%"
+        },
+        {
+          "value": "0.12",
+          "label": "40%"
+        },
+        {
+          "value": "0.15",
+          "label": "50%"
+        },
+        {
+          "value": "0.18",
+          "label": "60%"
+        },
+        {
+          "value": "0.21",
+          "label": "70%"
+        },
+        {
+          "value": "0.24",
+          "label": "80%"
+        },
+        {
+          "value": "0.27",
+          "label": "90%"
+        },
+        {
+          "value": "0.3",
+          "label": "100%（最大）"
+        }
+      ],
+      "help": [
+        "在绘制界面前以灰色提亮场景阴影。",
+        "提高暗部可见度，也可能使画面发灰。",
+        "先关闭；暗部过黑再小幅提高。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "0",
+      "default_source": "native runtime fallback",
+      "default_label": "0%（关闭） [默认]"
+    },
+    {
+      "name": "DARNER_PROBE_NEUTRAL",
+      "label": "中性探针光照",
+      "original_label": "NEUTRAL PROBE LIGHT",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "0.3",
+          "label": "开启"
+        },
+        {
+          "value": "0",
+          "label": "关闭"
+        }
+      ],
+      "help": [
+        "用中性颜色估算缺失的光照探针。",
+        "可改善暗部色偏；并非完整原版探针效果。",
+        "先用开启的0.3；异常变色时关闭对照。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "0",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_AMBIENT_SPECULAR",
+      "label": "反射估算",
+      "original_label": "REFLECTION ESTIMATE",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        }
+      ],
+      "help": [
+        "估算缺失的环境镜面反射。",
+        "可能引入不正确的反射颜色。",
+        "稳定与排错优先关闭；需要反射时单独试开。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_AMBIENT_AIR",
+      "label": "雾强度上限",
+      "original_label": "FOG CAP",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "1 [默认]"
+        },
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "1.5",
+          "label": "1.5"
+        },
+        {
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "value": "",
+          "label": "不限制"
+        }
+      ],
+      "help": [
+        "限制雾和空气光估算的最大强度。",
+        "上限较小雾更淡；主要改变画面观感。",
+        "先用1.5；雾过重试1，不限用于对照。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "1",
+      "default_source": "darner play-defaults",
+      "default_label": "1 [默认]"
+    },
+    {
+      "name": "DARNER_MENU_RT",
+      "label": "光线追踪方式",
+      "original_label": "RAY TRACING",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "off",
+          "label": "关闭"
+        },
+        {
+          "value": "software",
+          "label": "软件光追"
+        },
+        {
+          "value": "hardware",
+          "label": "硬件光追"
+        }
+      ],
+      "help": [
+        "选择关闭、软件光追或显卡硬件光追。",
+        "需要重启；硬件光追与4K组合目前有已知崩溃。",
+        "先关闭；若测试硬件光追，先用1440P。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "off",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_WATER_LIGHT",
+      "label": "水面光照",
+      "original_label": "WATER LIGHT",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "help": [
+        "启用水面光照的兼容处理。",
+        "改善水面明暗；不是完整原版光追反射。",
+        "保持开启；仅定位水面异常时关闭对照。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_LEAVE_OUT",
+      "label": "面部重定位与热浪扭曲",
+      "original_label": "FACE RELOCATION AND HEAT HAZE",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "跳过 [默认]"
+        },
+        {
+          "value": "02384a60fda6f2d0,731a39171b568298",
+          "label": "跳过"
+        },
+        {
+          "value": "",
+          "label": "运行（更慢、有拖影）"
+        }
+      ],
+      "help": [
+        "决定是否运行面部重定位与热浪相关着色器。",
+        "运行可能改善部分效果，也可能拖影或变慢。",
+        "先选跳过；排查人脸问题时再运行对照。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "02384a60fda6f2d0,731a39171b568298",
+      "default_source": "darner play-defaults",
+      "default_label": "跳过 [默认]"
+    },
+    {
+      "name": "DARNER_EARLY_DEPTH",
+      "label": "提前深度测试",
+      "original_label": "EARLY DEPTH TEST",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "开启 [默认]"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        }
+      ],
+      "help": [
+        "保留游戏的提前深度测试，少画遮挡像素。",
+        "通常减少无效着色；异常时可单项对照。",
+        "保持开启；只在定位遮挡错误时关闭。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "1",
+      "default_source": "darner play-defaults",
+      "default_label": "开启 [默认]"
+    },
+    {
+      "name": "DARNER_WC_NO_BACK",
+      "label": "跳过大型数据回写",
+      "original_label": "SKIP BIG COPY-BACKS",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "开启 [默认]"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        }
+      ],
+      "help": [
+        "将特定写合并内存的结果留在显卡侧。",
+        "减少GPU到CPU回写；只适用于符合条件的数据。",
+        "保持标注 [默认] 的值开启；异常时关闭做对照。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "1",
+      "default_source": "darner play-defaults",
+      "default_label": "开启 [默认]"
+    },
+    {
+      "name": "DARNER_INPLACE_VIEW",
+      "label": "显卡直接读取游戏内存",
+      "original_label": "CARD READS GAME MEMORY",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭（保留副本） [默认]"
+        },
+        {
+          "value": "",
+          "label": "关闭（保留副本）"
+        },
+        {
+          "value": "1",
+          "label": "部分直接访问"
+        },
+        {
+          "value": "2",
+          "label": "部分与缓冲区直接访问"
+        }
+      ],
+      "help": [
+        "上游F1选项：CARD READS GAME MEMORY。",
+        "脚本仅保存选项，不修改上游源码或引擎逻辑。",
+        "不确定时保留标注 [默认] 的值；实验项建议逐个对照测试。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭（保留副本） [默认]"
+    },
+    {
+      "name": "DARNER_VRAM_BUDGET_MB",
+      "label": "显存预算上限",
+      "original_label": "VIDEO MEMORY LIMIT",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "自动 [默认]"
+        },
+        {
+          "value": "",
+          "label": "自动"
+        },
+        {
+          "value": "4096",
+          "label": "4 GB"
+        },
+        {
+          "value": "6144",
+          "label": "6 GB"
+        },
+        {
+          "value": "8192",
+          "label": "8 GB"
+        },
+        {
+          "value": "10240",
+          "label": "10 GB"
+        },
+        {
+          "value": "12288",
+          "label": "12 GB"
+        }
+      ],
+      "help": [
+        "限制程序使用的显存预算。",
+        "不是提高显卡物理容量；过低会增加系统内存访问。",
+        "先用自动，保持其他程序少占显存。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "自动 [默认]"
+    },
+    {
+      "name": "DARNER_SOFT_VIEWS",
+      "label": "宽松视图（减少过场卡顿）",
+      "original_label": "SOFT VIEWS (NO CUT FREEZES)",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "开启 [默认]"
+        },
+        {
+          "value": "copies",
+          "label": "开启"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        }
+      ],
+      "help": [
+        "延后部分仅在账本中映射的内存视图操作。",
+        "减少映射与过场等待，CPU访问时再实体化。",
+        "保持开启；仅为定位映射问题关闭。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "copies",
+      "default_source": "darner play-defaults",
+      "default_label": "开启 [默认]"
+    },
+    {
+      "name": "DARNER_TEXTURE_NO_WAIT",
+      "label": "纹理不等待",
+      "original_label": "TEXTURE NO WAIT",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "开启 [默认]"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        }
+      ],
+      "help": [
+        "纹理刷新时减少等待游戏内存写入结束。",
+        "可少等候；贴图异常时适合单独关闭对照。",
+        "先保持开启；闪烁或旧贴图时试关闭。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "1",
+      "default_source": "darner play-defaults",
+      "default_label": "开启 [默认]"
+    },
+    {
+      "name": "DARNER_TEXTURE_QUALITY",
+      "label": "纹理质量",
+      "original_label": "TEXTURE QUALITY",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "完整 [默认]"
+        },
+        {
+          "value": "",
+          "label": "完整"
+        },
+        {
+          "value": "high",
+          "label": "高（减少显存）"
+        },
+        {
+          "value": "medium",
+          "label": "中（更省显存）"
+        },
+        {
+          "value": "half",
+          "label": "半分辨率纹理"
+        },
+        {
+          "value": "low",
+          "label": "低（四分之一，最省显存）"
+        }
+      ],
+      "help": [
+        "控制大纹理保留的最高细节层级。",
+        "降低可省显存，但近处纹理会变软；需重启。",
+        "RTX 5070 Ti先用高；显存紧张可试中。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "完整 [默认]"
+    },
+    {
+      "name": "DARNER_PAINTED_EVERY",
+      "label": "重绘纹理检查",
+      "original_label": "REPAINTED TEXTURES",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "每帧"
+        },
+        {
+          "value": "4",
+          "label": "每4帧"
+        }
+      ],
+      "help": [
+        "定期检查未主动声明重绘的纹理。",
+        "检查越频繁更新越快，也会增加处理开销。",
+        "先保持默认；旧贴图问题时逐级提高频率。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_RELAY",
+      "label": "中继（速度、三角形）",
+      "original_label": "RELAY (SPEED, TRIANGLES)",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "2 [默认]"
+        },
+        {
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "0",
+          "label": "0（关闭）"
+        }
+      ],
+      "help": [
+        "由独立线程按提交顺序回收GPU结果。",
+        "1分离回写；2进一步延后依赖等待。",
+        "先用2；定位同步异常时退到1或0。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "2",
+      "default_source": "darner play-defaults",
+      "default_label": "2 [默认]"
+    },
+    {
+      "name": "DARNER_CARD_STEPS",
+      "label": "显卡步骤",
+      "original_label": "CARD STEPS",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "2 [默认]"
+        },
+        {
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "0",
+          "label": "0（关闭）"
+        }
+      ],
+      "help": [
+        "把依赖GPU结果的常量填充与复制留在GPU。",
+        "1处理常量，2也处理缓冲复制；依赖中继2。",
+        "先用2，并搭配中继2；异常时逐级对照。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "2",
+      "default_source": "darner play-defaults",
+      "default_label": "2 [默认]"
+    },
+    {
+      "name": "DARNER_PLACED_FILLS",
+      "label": "放置复制后更新常量",
+      "original_label": "CONSTANTS AFTER PLACED COPIES",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "help": [
+        "在放置复制之后重新更新相关常量。",
+        "用于检验常量一致性，可能增加处理开销。",
+        "常规关闭；定位常量或位置错误时试开。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_NARROW_BARRIERS",
+      "label": "缩小GPU屏障范围",
+      "original_label": "NARROW GPU BARRIERS",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "help": [
+        "让GPU工作间的同步屏障只覆盖相关资源。",
+        "可能减少等待；属于上游可选实验路径。",
+        "先保持默认；渲染异常时关闭做对照。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_INDIRECT_BATCH",
+      "label": "间接批处理",
+      "original_label": "INDIRECT BATCH",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "2 [默认]"
+        },
+        {
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "0",
+          "label": "0（关闭）"
+        }
+      ],
+      "help": [
+        "合并间接绘制参数的校验与执行批次。",
+        "0逐条，1批处理，2允许跨相邻调度合批。",
+        "保持2；有异常时退到1再对照。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "2",
+      "default_source": "darner play-defaults",
+      "default_label": "2 [默认]"
+    },
+    {
+      "name": "DARNER_CARD_BUFFERS_MIN_KB",
+      "label": "显卡比较起点（KB）",
+      "original_label": "CARD COMPARES FROM (KB)",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "64 [默认]"
+        },
+        {
+          "value": "64",
+          "label": "64"
+        },
+        {
+          "value": "1024",
+          "label": "1024"
+        }
+      ],
+      "help": [
+        "设置多大的缓冲才交给GPU比较变化。",
+        "64覆盖较小缓冲；1024减少小型比较任务。",
+        "先用64；CPU/GPU开销对照再试1024。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "64",
+      "default_source": "darner play-defaults",
+      "default_label": "64 [默认]"
+    },
+    {
+      "name": "DARNER_PORT_CONSTANTS",
+      "label": "常量堆原位使用",
+      "original_label": "CONSTANTS HEAP IN PLACE",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "help": [
+        "把游戏常量映射成共享宿主堆，减少搬运。",
+        "需要驱动支持，属于实验路径。",
+        "常规先关；只在独立性能对照时试开。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_THIN",
+      "label": "精简命令列表",
+      "original_label": "THIN LISTS",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "开启 [默认]"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        }
+      ],
+      "help": [
+        "在工作线程翻译命令列表并批量记录。",
+        "可减轻提交线程；收益取决于场景与CPU。",
+        "先保持开启；异常时关闭做对照。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "1",
+      "default_source": "darner play-defaults",
+      "default_label": "开启 [默认]"
+    },
+    {
+      "name": "DARNER_JOIN_PARTS",
+      "label": "合并分段",
+      "original_label": "JOIN PARTS",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "8 [默认]"
+        },
+        {
+          "value": "8",
+          "label": "8"
+        },
+        {
+          "value": "",
+          "label": "1（关闭）"
+        }
+      ],
+      "help": [
+        "把可合并的提交分段集中发给驱动。",
+        "8减少提交次数；1关闭合并。",
+        "先用8；定位延迟或同步问题时用1对照。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "8",
+      "default_source": "darner play-defaults",
+      "default_label": "8 [默认]"
+    },
+    {
+      "name": "DARNER_ASYNC_SUBMIT",
+      "label": "异步提交（非精简时插帧）",
+      "original_label": "ASYNC SUBMIT (FRAME GEN WITHOUT THIN)",
+      "live": false,
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "help": [
+        "让独立线程准备和提交GPU工作。",
+        "可重叠部分CPU/GPU工作，也改变提交时序。",
+        "常规先关；非精简插帧路径按需试开。"
+      ],
+      "origin": "upstream-f1",
+      "source": "crates/darner-gpu/src/host/menu.rs",
+      "default_value": "",
+      "default_source": "native runtime fallback",
+      "default_label": "关闭 [默认]"
+    },
+    {
+      "name": "DARNER_PAGE_BUFFERS",
+      "label": "页缓冲内存模式",
+      "original_label": "DARNER_PAGE_BUFFERS",
+      "group": "memory",
+      "origin": "upstream-extended",
+      "source": "crates/darner-gpu/src/pagebuf.rs",
+      "live": false,
+      "default_label": "模式3 · 直接页缓冲 [默认]",
+      "help": [
+        "对缓冲区按页提供存储，降低整块副本占用。",
+        "本次源码对所有PC默认使用3；其他模式为对照/实验。",
+        "先默认3；出现新纹理问题时试0对照。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "模式3 · 直接页缓冲 [默认]"
+        },
+        {
+          "value": "0",
+          "label": "0 · 关闭，旧整块副本"
+        },
+        {
+          "value": "1",
+          "label": "1 · 显存不足副本原型"
+        },
+        {
+          "value": "2",
+          "label": "2 · 按页存储/回收（实验）"
+        },
+        {
+          "value": "3",
+          "label": "3 · 直接页缓冲"
+        },
+        {
+          "value": "4",
+          "label": "4 · 热页驻留显存（实验）"
+        }
+      ],
+      "default_value": "3",
+      "default_source": "darner play-defaults"
+    },
+    {
+      "name": "DARNER_HEAP_TWIN",
+      "label": "图形堆显存副本",
+      "original_label": "DARNER_HEAP_TWIN",
+      "group": "memory",
+      "origin": "upstream-extended",
+      "source": "crates/darner-gpu/src/heap_twin.rs",
+      "live": false,
+      "default_label": "开启 [默认]",
+      "help": [
+        "保留CPU可追踪图形堆及GPU侧副本。",
+        "当前Play默认开启；关闭时CBV对齐不能启用。",
+        "先保持默认，渲染异常时才关闭对照。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "开启 [默认]"
+        },
+        {
+          "value": "0",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "default_value": "1",
+      "default_source": "darner play-defaults"
+    },
+    {
+      "name": "DARNER_CBV_ALIGN",
+      "label": "常量缓冲区对齐级别",
+      "original_label": "DARNER_CBV_ALIGN",
+      "group": "advanced",
+      "origin": "upstream-extended",
+      "source": "crates/darner-loader/src/cbv_align.rs",
+      "live": false,
+      "default_label": "级别1 · 已知池对齐 [默认]",
+      "help": [
+        "对已知游戏版本的常量缓冲分配做256字节对齐。",
+        "依赖图形堆副本；2级可能耗尽材质堆并崩溃。",
+        "先默认1；2还需额外解锁，不建议日常使用。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "级别1 · 已知池对齐 [默认]"
+        },
+        {
+          "value": "0",
+          "label": "0 · 关闭"
+        },
+        {
+          "value": "1",
+          "label": "1 · 已知池对齐"
+        },
+        {
+          "value": "2",
+          "label": "2 · 扩展材质堆（危险实验）"
+        }
+      ],
+      "default_value": "1",
+      "default_source": "darner play-defaults"
+    },
+    {
+      "name": "DARNER_CBV_ALIGN_HEAP",
+      "label": "允许危险的材质堆对齐",
+      "original_label": "DARNER_CBV_ALIGN_HEAP",
+      "group": "advanced",
+      "origin": "upstream-extended",
+      "source": "crates/darner-gpu/src/heap_twin.rs",
+      "live": false,
+      "default_label": "关闭 [默认]",
+      "help": [
+        "允许CBV对齐级别2实际应用到材质堆。",
+        "上游报告可能堆耗尽、越界、崩溃，仅用于实验。",
+        "保持默认关闭；普通测试无需解锁。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "0",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "default_value": "0",
+      "default_source": "native runtime fallback"
+    },
+    {
+      "name": "DARNER_WRITE_SITES",
+      "label": "已知写入点优化",
+      "original_label": "DARNER_WRITE_SITES",
+      "group": "advanced",
+      "origin": "upstream-extended",
+      "source": "crates/darner-loader/src/write_sites.rs",
+      "live": false,
+      "default_label": "自动 [默认]",
+      "help": [
+        "在已知版本的特定写入点先比较，减少无变化写入。",
+        "需对应版本字节检查通过；本项不写外部学习文件。",
+        "先auto，排查兼容问题时再显式关闭。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "自动 [默认]"
+        },
+        {
+          "value": "auto",
+          "label": "自动应用已知写入点"
+        },
+        {
+          "value": "",
+          "label": "关闭（显式取消默认auto）"
+        }
+      ],
+      "default_value": "auto",
+      "default_source": "darner play-defaults"
+    },
+    {
+      "name": "DARNER_ALIAS_SHARE",
+      "label": "HDR别名共享纹理副本",
+      "original_label": "DARNER_ALIAS_SHARE",
+      "group": "memory",
+      "origin": "upstream-extended",
+      "source": "crates/darner-gpu/src/resource.rs",
+      "live": false,
+      "default_label": "开启 [默认]",
+      "help": [
+        "让兼容HDR别名共享一个主机侧纹理副本。",
+        "可减少重复副本；依赖设备支持，不保证提高帧率。",
+        "先保持默认；渲染异常时可关闭对照。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "开启 [默认]"
+        },
+        {
+          "value": "0",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "default_value": "1",
+      "default_source": "darner play-defaults"
+    },
+    {
+      "name": "DARNER_PRESENT_SENT",
+      "label": "提交线程执行插帧呈现",
+      "original_label": "DARNER_PRESENT_SENT",
+      "group": "framegen",
+      "origin": "upstream-extended",
+      "source": "crates/darner-gpu/src/host.rs",
+      "live": false,
+      "default_label": "关闭 [默认]",
+      "help": [
+        "将DLSS插帧的Present调用交给发送线程。",
+        "实验项；依赖中继等路径，不能和SUBMIT_SPLIT一起开。",
+        "先关闭，只在插帧节奏对照测试中单独尝试。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "0",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "default_value": "0",
+      "default_source": "native runtime fallback"
+    },
+    {
+      "name": "DARNER_SHOW_CONSOLE",
+      "label": "保留本进程控制台窗口",
+      "original_label": "DARNER_SHOW_CONSOLE",
+      "group": "stats",
+      "origin": "upstream-extended",
+      "source": "apps/darner/src/play.rs",
+      "live": false,
+      "default_label": "自动（按启动方式） [默认]",
+      "help": [
+        "游戏独占控制台时不将其启动窗口最小化。",
+        "共享TUI控制台时不一定适用，不影响日志保存。",
+        "需要实时控制台时开启，一般保持默认。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "自动（按启动方式） [默认]"
+        },
+        {
+          "value": "0",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "default_value": null,
+      "default_source": "native runtime fallback"
+    },
+    {
+      "name": "DARNER_TEX_PARK_MAX_MB",
+      "label": "纹理停放内存最大量",
+      "original_label": "DARNER_TEX_PARK_MAX_MB",
+      "group": "memory",
+      "origin": "upstream-extended",
+      "source": "crates/darner-gpu/src/pool.rs",
+      "live": false,
+      "default_label": "自动（按可用内存保护） [默认]",
+      "help": [
+        "限制停放在系统内存中的纹理块总量。",
+        "太低可能让纹理延后，不是显存物理容量。",
+        "先动态默认；内存紧张时再限制。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "自动（按可用内存保护） [默认]"
+        },
+        {
+          "value": "1024",
+          "label": "1024 MiB"
+        },
+        {
+          "value": "2048",
+          "label": "2048 MiB"
+        },
+        {
+          "value": "4096",
+          "label": "4096 MiB"
+        },
+        {
+          "value": "8192",
+          "label": "8192 MiB"
+        },
+        {
+          "value": "12288",
+          "label": "12288 MiB"
+        }
+      ],
+      "default_value": null,
+      "default_source": "native runtime fallback"
+    },
+    {
+      "name": "DARNER_TEX_PARK_SHARED_KEEP_FREE_MB",
+      "label": "共享显存预留空间",
+      "original_label": "DARNER_TEX_PARK_SHARED_KEEP_FREE_MB",
+      "group": "memory",
+      "origin": "upstream-extended",
+      "source": "crates/darner-gpu/src/pool.rs",
+      "live": false,
+      "default_label": "自动（随共享预算，最高3 GiB） [默认]",
+      "help": [
+        "给Windows共享GPU内存预算保留指定MiB空间。",
+        "限制纹理停放增长，过大也可能影响加载。",
+        "先默认，共享显存接近满时可适当提高。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "自动（随共享预算，最高3 GiB） [默认]"
+        },
+        {
+          "value": "0",
+          "label": "0 MiB"
+        },
+        {
+          "value": "512",
+          "label": "512 MiB"
+        },
+        {
+          "value": "1024",
+          "label": "1024 MiB"
+        },
+        {
+          "value": "2048",
+          "label": "2048 MiB"
+        },
+        {
+          "value": "4096",
+          "label": "4096 MiB"
+        },
+        {
+          "value": "8192",
+          "label": "8192 MiB"
+        }
+      ],
+      "default_value": null,
+      "default_source": "native runtime fallback"
+    },
+    {
+      "name": "DARNER_TEX_PARK_PHYS_FLOOR_MB",
+      "label": "纹理停放的可用RAM下限",
+      "original_label": "DARNER_TEX_PARK_PHYS_FLOOR_MB",
+      "group": "memory",
+      "origin": "upstream-extended",
+      "source": "crates/darner-gpu/src/pool.rs",
+      "live": false,
+      "default_label": "1024 MiB [默认]",
+      "help": [
+        "可用物理内存低于此MiB阈值时停止新增停放。",
+        "只限制纹理停放，不能约束所有内存分配。",
+        "先默认，不要轻易降低保护阈值。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "1024 MiB [默认]"
+        },
+        {
+          "value": "0",
+          "label": "0 MiB"
+        },
+        {
+          "value": "512",
+          "label": "512 MiB"
+        },
+        {
+          "value": "1024",
+          "label": "1024 MiB"
+        },
+        {
+          "value": "2048",
+          "label": "2048 MiB"
+        },
+        {
+          "value": "4096",
+          "label": "4096 MiB"
+        },
+        {
+          "value": "8192",
+          "label": "8192 MiB"
+        }
+      ],
+      "default_value": "1024",
+      "default_source": "native runtime fallback"
+    },
+    {
+      "name": "DARNER_TEX_PARK_COMMIT_FLOOR_MB",
+      "label": "纹理停放的提交余量下限",
+      "original_label": "DARNER_TEX_PARK_COMMIT_FLOOR_MB",
+      "group": "memory",
+      "origin": "upstream-extended",
+      "source": "crates/darner-gpu/src/pool.rs",
+      "live": false,
+      "default_label": "2048 MiB [默认]",
+      "help": [
+        "RAM加页面文件的可提交余量低于阈值时停止停放。",
+        "不会自动调整系统页面文件，也不是显存上限。",
+        "保持默认；页面文件紧张时应多留余量。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "2048 MiB [默认]"
+        },
+        {
+          "value": "0",
+          "label": "0 MiB"
+        },
+        {
+          "value": "512",
+          "label": "512 MiB"
+        },
+        {
+          "value": "1024",
+          "label": "1024 MiB"
+        },
+        {
+          "value": "2048",
+          "label": "2048 MiB"
+        },
+        {
+          "value": "4096",
+          "label": "4096 MiB"
+        },
+        {
+          "value": "8192",
+          "label": "8192 MiB"
+        }
+      ],
+      "default_value": "2048",
+      "default_source": "native runtime fallback"
+    },
+    {
+      "name": "DARNER_TEX_PARK_LESS_MB",
+      "label": "纹理显存目标额外预留",
+      "original_label": "DARNER_TEX_PARK_LESS_MB",
+      "group": "memory",
+      "origin": "upstream-extended",
+      "source": "crates/darner-gpu/src/pool.rs",
+      "live": false,
+      "default_label": "自动（DLSS插帧时2300 MiB，否则0） [默认]",
+      "help": [
+        "在纹理显存目标中额外留出指定MiB空间。",
+        "可给几何和插帧留空间；太大会增加系统内存访问。",
+        "先默认，排查显存竞争时逐级调整。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "自动（DLSS插帧时2300 MiB，否则0） [默认]"
+        },
+        {
+          "value": "0",
+          "label": "0 MiB"
+        },
+        {
+          "value": "512",
+          "label": "512 MiB"
+        },
+        {
+          "value": "1024",
+          "label": "1024 MiB"
+        },
+        {
+          "value": "2048",
+          "label": "2048 MiB"
+        },
+        {
+          "value": "2300",
+          "label": "2300 MiB"
+        },
+        {
+          "value": "3072",
+          "label": "3072 MiB"
+        },
+        {
+          "value": "4096",
+          "label": "4096 MiB"
+        }
+      ],
+      "default_value": null,
+      "default_source": "native runtime fallback"
+    },
+    {
+      "name": "DARNER_XMEM_SEC_COMMIT",
+      "label": "主机物理页完整提交段",
+      "original_label": "DARNER_XMEM_SEC_COMMIT",
+      "group": "memory",
+      "origin": "upstream-extended",
+      "source": "crates/darner-hle/src/modules/xmem.rs",
+      "live": false,
+      "default_label": "关闭 [默认]",
+      "help": [
+        "预先提交主机物理页段，供整段GPU堆尝试打开。",
+        "实验项，可能显著增加提交量，失败后才回退。",
+        "先关闭，不应当作通用省内存开关。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "0",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "default_value": "0",
+      "default_source": "native runtime fallback"
+    },
+    {
+      "name": "DARNER_TITLE_MEMORY",
+      "label": "向游戏上报内存的方式",
+      "original_label": "DARNER_TITLE_MEMORY",
+      "group": "memory",
+      "origin": "upstream-extended",
+      "source": "crates/darner-hle/src/modules/xmem.rs",
+      "live": false,
+      "default_label": "进程占用，按游戏上限85%封顶 [默认]",
+      "help": [
+        "选择游戏看到的主机内存使用统计方式。",
+        "默认避免误报超限，不等于实际PC内存减少。",
+        "先默认；process旧统计可能导致游戏主动退出。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "进程占用，按游戏上限85%封顶 [默认]"
+        },
+        {
+          "value": "own",
+          "label": "仅游戏自身（实验）"
+        },
+        {
+          "value": "process",
+          "label": "整个PC进程（旧行为，有风险）"
+        }
+      ],
+      "default_value": null,
+      "default_source": "native runtime fallback"
+    },
+    {
+      "name": "DARNER_TEX_PARK",
+      "label": "纹理显存/系统内存停放",
+      "original_label": "DARNER_TEX_PARK",
+      "group": "memory",
+      "origin": "upstream-extended",
+      "source": "crates/darner-gpu/src/pool.rs",
+      "live": false,
+      "default_label": "模式1 · 按预算停放 [默认]",
+      "help": [
+        "显存紧张时按预算将完整纹理停放在系统内存。",
+        "保留细节但可能走PCIe；2还会迁移，属于实验。",
+        "先默认1，内存保护阈值仅在该机制中适用。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "模式1 · 按预算停放 [默认]"
+        },
+        {
+          "value": "0",
+          "label": "0 · 关闭停放"
+        },
+        {
+          "value": "1",
+          "label": "1 · 按预算停放"
+        },
+        {
+          "value": "2",
+          "label": "2 · 整块双向迁移（实验）"
+        }
+      ],
+      "default_value": "1",
+      "default_source": "darner play-defaults"
+    },
+    {
+      "name": "DARNER_ASK_JOIN_COST",
+      "label": "按成本合并写监控查询",
+      "original_label": "DARNER_ASK_JOIN_COST",
+      "group": "advanced",
+      "origin": "upstream-extended",
+      "source": "crates/darner-gpu/src/askcost.rs",
+      "live": false,
+      "default_label": "开启（按测量成本合并） [默认]",
+      "help": [
+        "按实测调用成本合并写监控查询范围，减少提交线程开销。",
+        "本次最新源码默认开启；只改范围分组，不改变需查询内容。",
+        "先跟随默认；CPU同步耗时对照测试时可关闭。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "开启（按测量成本合并） [默认]"
+        },
+        {
+          "value": "0",
+          "label": "关闭（旧固定范围）"
+        },
+        {
+          "value": "1",
+          "label": "开启（按测量成本合并）"
+        }
+      ],
+      "default_value": "1",
+      "default_source": "darner play-defaults"
+    },
+    {
+      "name": "DARNER_SUBMIT_SPLIT",
+      "label": "提交线程拆分",
+      "original_label": "DARNER_SUBMIT_SPLIT",
+      "group": "advanced",
+      "origin": "upstream-extended",
+      "source": "crates/darner-gpu/src/host.rs",
+      "live": false,
+      "default_value": "0",
+      "default_label": "关闭 [默认]",
+      "help": [
+        "拆开提交准备与发送，尝试让CPU工作重叠。",
+        "最新代码因远处树木闪烁已恢复默认关闭；模式2也属实验。",
+        "先保持关闭；只在对照测试时开启，勿与提前呈现同时启用。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "0",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "模式1 · 准备与发送分离"
+        },
+        {
+          "value": "2",
+          "label": "模式2 · 拆分发送（实验）"
+        }
+      ],
+      "default_source": "native runtime fallback"
+    },
+    {
+      "name": "DARNER_PRESENT_QUEUE",
+      "label": "独立呈现队列",
+      "original_label": "DARNER_PRESENT_QUEUE",
+      "group": "advanced",
+      "origin": "upstream-extended",
+      "source": "crates/darner-gpu/src/host.rs",
+      "live": false,
+      "default_value": "0",
+      "default_label": "关闭 [默认]",
+      "help": [
+        "给交换链使用独立呈现队列，尝试减少显示阻塞。",
+        "上次默认开启曾出现远处树木闪烁，最新代码已恢复关闭。",
+        "先保持关闭；需要时与提交拆分分开测试。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "0",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "default_source": "native runtime fallback"
+    },
+    {
+      "name": "DARNER_TITLE_AFFINITY",
+      "label": "游戏线程调度",
+      "original_label": "DARNER_TITLE_AFFINITY",
+      "group": "advanced",
+      "origin": "upstream-extended",
+      "source": "crates/darner-hle/src/modules/kernel.rs",
+      "live": false,
+      "default_value": "free",
+      "default_label": "Windows 自由调度 [默认]",
+      "help": [
+        "决定如何处理游戏请求的CPU线程亲和性。",
+        "自由调度由Windows分配；高性能映射不一定更快，原始绑核用于对照。",
+        "当前默认自由调度；不要仅因有大小核就强行绑核。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "Windows 自由调度 [默认]"
+        },
+        {
+          "value": "free",
+          "label": "Windows 自由调度"
+        },
+        {
+          "value": "fast",
+          "label": "优先映射到高性能核心"
+        },
+        {
+          "value": "keep",
+          "label": "保留游戏原始绑核"
+        }
+      ],
+      "default_source": "darner play-defaults"
+    },
+    {
+      "name": "DARNER_NONCOHERENT_NO_BACK",
+      "label": "非一致性图形内存免回读",
+      "original_label": "DARNER_NONCOHERENT_NO_BACK",
+      "group": "memory",
+      "origin": "upstream-extended",
+      "source": "crates/darner-hle/src/modules/xmem.rs",
+      "live": false,
+      "default_value": "1",
+      "default_label": "开启 [默认]",
+      "help": [
+        "对游戏未要求CPU缓存一致性的图形内存，省去GPU写入后的回读。",
+        "减少部分GPU→CPU搬运；硬件光追开启时自动停用，避免人物皮肤和衣服拉伸闪烁。",
+        "先保持开启；若出现新材质或模型异常，可关闭对照。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "开启 [默认]"
+        },
+        {
+          "value": "0",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "default_source": "darner play-defaults"
+    },
+    {
+      "name": "DARNER_EXACT64",
+      "label": "Wave64 精确翻译",
+      "original_label": "DARNER_EXACT64",
+      "group": "advanced",
+      "origin": "upstream-extended",
+      "source": "apps/darner/src/play.rs",
+      "live": false,
+      "default_value": "1",
+      "default_label": "开启 [默认]",
+      "help": [
+        "精确处理部分Wave64着色器，补回时域与反射相关计算。",
+        "用于改善反射涂抹和拖影；改变此项会切换着色器缓存键。",
+        "先保持开启；切换后首次翻译/预热变慢属预期，不必删除缓存。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "开启 [默认]"
+        },
+        {
+          "value": "0",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "开启"
+        }
+      ],
+      "default_source": "darner play-defaults"
+    },
+    {
+      "name": "DARNER_TWIN_AHEAD_PIECE",
+      "label": "图形堆提前扫描分块",
+      "original_label": "DARNER_TWIN_AHEAD_PIECE",
+      "group": "memory",
+      "origin": "upstream-extended",
+      "source": "crates/darner-gpu/src/heap_twin.rs",
+      "live": false,
+      "default_value": "0",
+      "default_label": "关闭（不分块） [默认]",
+      "help": [
+        "限制图形堆提前同步线程一次写监视查询的范围，数值单位为2 MiB。",
+        "这是实验参数；上游实测分块反而更慢，所以没有默认启用。",
+        "先保持不分块；只在日志确认写监视长等待时尝试。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "关闭（不分块） [默认]"
+        },
+        {
+          "value": "0",
+          "label": "关闭（不分块）"
+        },
+        {
+          "value": "1",
+          "label": "2 MiB / 块"
+        },
+        {
+          "value": "2",
+          "label": "4 MiB / 块"
+        },
+        {
+          "value": "4",
+          "label": "8 MiB / 块"
+        },
+        {
+          "value": "8",
+          "label": "16 MiB / 块"
+        },
+        {
+          "value": "16",
+          "label": "32 MiB / 块"
+        },
+        {
+          "value": "32",
+          "label": "64 MiB / 块"
+        }
+      ],
+      "default_source": "native runtime fallback"
+    },
+    {
+      "name": "DARNER_SKIP_BINK",
+      "label": "跳过启动动画",
+      "original_label": "DARNER_SKIP_BINK",
+      "group": "advanced",
+      "origin": "upstream-extended",
+      "source": "crates/darner-hle/src/modules/bink.rs",
+      "live": false,
+      "default_value": "0",
+      "default_label": "关闭 [默认]",
+      "help": [
+        "跳过进入世界前的片头、标志等Bink动画。",
+        "最新代码不会跳过进入世界后的任务过场；跳过循环背景会让菜单背景变黑。",
+        "通常关闭；只想缩短片头时选非循环动画，不建议跳过全部。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "关闭 [默认]"
+        },
+        {
+          "value": "0",
+          "label": "关闭"
+        },
+        {
+          "value": "1",
+          "label": "跳过非循环启动动画"
+        },
+        {
+          "value": "all",
+          "label": "连菜单背景动画也跳过"
+        }
+      ],
+      "default_source": "native runtime fallback"
+    },
+    {
+      "name": "DARNER_UPDATE_CHECK",
+      "label": "启动时检查新版本",
+      "original_label": "DARNER_UPDATE_CHECK",
+      "group": "advanced",
+      "origin": "upstream-extended",
+      "source": "apps/darner/src/play.rs",
+      "live": false,
+      "default_value": null,
+      "default_label": "自动（正式版检查） [默认]",
+      "default_source": "native runtime fallback",
+      "help": [
+        "启动时在后台查询项目正式版标签，并显示更新提示。",
+        "只请求版本信息，不自动下载或替换程序；没有正式版标签的开发/测试构建会跳过。",
+        "通常保留自动；不希望启动时联网查询版本可关闭。"
+      ],
+      "values": [
+        {
+          "value": null,
+          "label": "自动（正式版检查） [默认]"
+        },
+        {
+          "value": "1",
+          "label": "允许检查（正式版标签适用）"
+        },
+        {
+          "value": "0",
+          "label": "关闭"
+        }
+      ]
+    }
+  ],
+  "upstream_url": "https://codefloe.com/TrustNo1/Darner",
+  "default_display": "resolved-value-with-default-badge"
+}
